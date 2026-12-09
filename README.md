@@ -1,16 +1,15 @@
-## Hi there 👋
+### About
+- Lazy af
+- Talentless
+- Speaks French & English
 
-<!--
-**blineko/blineko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Interests
+- Audio processing and media codings
+- Legacy technologies and digital preservation
 
-Here are some ideas to get you started:
+### Languages
+`Python` · `Rust` · `JavaScript`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+*Exploring, experimenting and building things.*
